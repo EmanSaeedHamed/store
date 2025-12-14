@@ -1,0 +1,25 @@
+.counter svg {
+    width: .9375rem;
+}
+.counter span{
+    font-size: 1.75rem;
+}
+
+.product-card p ,
+.product-card h2{
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.product-img span{
+    right: .9375rem;
+    top: 1.25rem;
+    font-size: 1.125rem;
+}
+
+.price-sale{
+    font-weight: 900;
+    font-size: 1.25rem;
+}
